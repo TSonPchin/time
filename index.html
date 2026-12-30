@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini Timer</title>
+<meta name="claude:search" content="Đồng hồ hẹn giờ nhỏ gọn chạy trên web, giao diện tiếng Việt. Đặt mốc giờ lặp lại hoặc đếm ngược, báo bằng âm thanh, thông báo hoặc Discord. Có nút mở panel nổi.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home">
+<div id="app">
+  <div id="bar">
+    <span id="brand">Mini Timer</span>
+    <div id="actions">
+      <button id="btnPip" title="Panel nổi" aria-label="Panel nổi"><svg viewBox="0 0 12 12"><path d="M1.5 2.5h9v7h-9z"/><path d="M6 6h3v2H6z"/></svg></button>
+      <button id="btnAdd" title="Thêm đồng hồ" aria-label="Thêm đồng hồ"><svg viewBox="0 0 12 12"><path d="M6 2v8M2 6h8"/></svg></button>
+      <button id="btnSet" title="Cài đặt" aria-label="Cài đặt"><svg viewBox="0 0 12 12"><path d="M1.5 3.5h9M1.5 8.5h9"/><circle cx="4" cy="3.5" r="1.4"/><circle cx="8" cy="8.5" r="1.4"/></svg></button>
+    </div>
+  </div>
+  <div id="list"></div>
+  <p id="msg" role="status" hidden></p>
+  <div id="panel" hidden></div>
+</div>
+<p id="note">Panel nổi đang mở. Giữ tab này, đóng tab là panel tắt theo.</p>
+</main>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
